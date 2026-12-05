@@ -26,3 +26,8 @@
 
 *a tree*
 > don't make me do this lol
+
+
+# room 1
+<img width="680" height="360" alt="image" src="https://github.com/user-attachments/assets/12f5b4b0-fe16-4bc9-925d-a3ecbfd68775" />
+
