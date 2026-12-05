@@ -1,6 +1,6 @@
 # PulseShift
 
-PulseShift is an indie game where you kill zombies and get difrent powerups and coins!
+***Play as an adventurous bear fighting off zombie hordes, grabbing coins and powerups, and taking down Honey Man—a villain made entirely of honey. Beware of suspicious bushes. (Made in GameMaker)***
 
 *I'm going to build it using GameMaker with hackclub phantom's guide*
 
