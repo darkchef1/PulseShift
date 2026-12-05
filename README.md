@@ -28,7 +28,7 @@
 > don't make me do this lol
 
 
-##shooting
+## shooting
 <img width="450" height="450" alt="giphy" src="https://github.com/user-attachments/assets/728f7b27-e5fc-4f70-b407-670b30e80c6a" />
 
 
