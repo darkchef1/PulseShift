@@ -2,7 +2,7 @@
 
 PulseShift is an indie game where you kill zombies and get difrent powerups and coins!
 
-*I'm going to build it using GameMaker*
+*I'm going to build it using GameMaker with hackclub phantom's guide*
 
 ## player
 <img width="400" height="400" alt="image" src="https://github.com/user-attachments/assets/880bee82-5dbb-4d17-818d-3d37f8f468e7" />
