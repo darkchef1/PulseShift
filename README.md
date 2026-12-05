@@ -10,7 +10,7 @@ PulseShift is an indie game where you kill zombies and get difrent powerups and 
 *The player - bear*
 > a lonely bear looking for adventure and fighting the evil
 ## Honey Man
-<img width="580" height="578" alt="image" src="https://github.com/user-attachments/assets/062a5c2d-7c52-42b7-a495-28b6631e0cb5" />
+<img width="400" height="400" alt="image" src="https://github.com/user-attachments/assets/062a5c2d-7c52-42b7-a495-28b6631e0cb5" />
 
 *The villain - Honey Man*
 > a human who ate so much honey he became it!
