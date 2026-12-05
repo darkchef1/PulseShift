@@ -17,10 +17,12 @@ PulseShift is an indie game where you kill zombies and get difrent powerups and 
 
 ## bush
 <img width="400" height="400" alt="image" src="https://github.com/user-attachments/assets/1cba0d98-c332-40f5-82df-d7094feee42f" />
+
 *The bush lol*
 > just a regular bush... or is it?
 
 ## tree
-<img width="582" height="575" alt="image" src="https://github.com/user-attachments/assets/5d552dca-b300-4a38-92de-676a8aaa955e" />
+<img width="400" height="400" alt="image" src="https://github.com/user-attachments/assets/5d552dca-b300-4a38-92de-676a8aaa955e" />
+
 * a tree*
 > don't make me do this lol
