@@ -27,7 +27,18 @@
 *a tree*
 > don't make me do this lol
 
+<img width="450" height="450" alt="giphy" src="https://github.com/user-attachments/assets/728f7b27-e5fc-4f70-b407-670b30e80c6a" />
+
 
 # room 1
-<img width="680" height="360" alt="image" src="https://github.com/user-attachments/assets/12f5b4b0-fe16-4bc9-925d-a3ecbfd68775" />
+<img width="680" height="360" alt="image" src="https://github.com/user-attachments/assets/d1553dbe-0be6-43b2-a8d8-bcc62275f357" />
+
+-In this room your goal is to take out all of the Honey Man using your bullets
+
+*To shoot, press 'E'*
+
+-If you want to aim your shot, press W,A,S,D to look where you want to shoot and then press E
+
+
+
 
