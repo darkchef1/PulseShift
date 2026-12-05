@@ -35,7 +35,7 @@
 # room 1
 <img width="680" height="360" alt="image" src="https://github.com/user-attachments/assets/d1553dbe-0be6-43b2-a8d8-bcc62275f357" />
 
-- In this room your goal is to take out all of the Honey Man using your bullets
+- In this room your goal is to take out all of the Honey Man using your bullets. Try not to die!
 
 *To shoot, press 'E'*
 
