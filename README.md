@@ -32,6 +32,12 @@
 <img width="450" height="450" alt="giphy" src="https://github.com/user-attachments/assets/728f7b27-e5fc-4f70-b407-670b30e80c6a" />
 
 
+## healing
+<img width="450" height="450" alt="giphy" src="https://github.com/user-attachments/assets/7659129b-2148-48ef-bf96-6da8f90092e5" />
+
+- To get healing honey you need to kill Honey Man, drop rate is 1 every 4 kills
+
+
 # room 1
 <img width="680" height="360" alt="image" src="https://github.com/user-attachments/assets/d1553dbe-0be6-43b2-a8d8-bcc62275f357" />
 
