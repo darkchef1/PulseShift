@@ -49,6 +49,12 @@
 
 - In this room your goal is to take out all of the Honey Man using your bullets. Try not to die!
 
+
+# room 2
+<img width="680" height="360" alt="image" src="https://github.com/user-attachments/assets/5e0a9d40-231e-46c7-8472-2951aee377a1" />
+
+- In this room your goal is to kill all the Honey man that will spawn!
+
 *To shoot, press 'E'*
 
 - If you want to aim your shot, press W,A,S,D to look where you want to shoot and then press E
