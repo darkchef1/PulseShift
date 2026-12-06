@@ -59,6 +59,8 @@
 
 - If you want to aim your shot, press W,A,S,D to look where you want to shoot and then press E
 
+[PLAY HERE](https://darkchef.itch.io/pulseshift)
+
 
 
 
