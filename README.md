@@ -28,6 +28,12 @@
 > don't make me do this lol
 
 
+## spawner
+<img width="400" height="400" alt="image" src="https://github.com/user-attachments/assets/2c490f32-7a6e-4ac7-a69e-b58c9208b24e" />
+
+*a spawner*
+> spawns Honey Mans every few seconds... careful 
+
 ## shooting
 <img width="450" height="450" alt="giphy" src="https://github.com/user-attachments/assets/728f7b27-e5fc-4f70-b407-670b30e80c6a" />
 
