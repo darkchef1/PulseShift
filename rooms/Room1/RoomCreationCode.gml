@@ -1,0 +1,1 @@
+audio_play_sound(backround_music, 1, false)
