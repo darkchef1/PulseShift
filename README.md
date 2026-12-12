@@ -57,6 +57,8 @@
 
 ## Playing instructions
 
+*To walk, press W/A/S/D*
+
 *To shoot, press 'E'*
 
 - If you want to aim your shot, press W,A,S,D to look where you want to shoot and then press E
